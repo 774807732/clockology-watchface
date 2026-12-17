@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clockology表盘制作"
+  short_description: "从腕表参考图重绘满屏表盘，生成并验证可导入的 Clockology 动态表盘包"
+  default_prompt: "用 $clockology-watchface 依据我提供的腕表图片制作 Apple Watch S9 圆角满屏动态表盘，交付 .clock2 和预览。"

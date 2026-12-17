@@ -1,0 +1,321 @@
+{
+  "document": {
+    "faceFamily": "fullScreen",
+    "faceFamilyForExport": null,
+    "familySettings": {
+      "backgroundColorStyle": "disabled",
+      "backgroundStyle": "normalBlack",
+      "colorStyle": "multicolor"
+    },
+    "hidePreviewBackground": false,
+    "kindForComplications": "S__00",
+    "profileSetting": {
+      "instagramHandle": "",
+      "profileName": "",
+      "tikTokHandle": "",
+      "twitterHandle": "",
+      "vID": "",
+      "youTubeChannel": ""
+    },
+    "schemaVersion": 6,
+    "subscriberProtected": false
+  },
+  "group": {
+    "clkComplicatonFamily": 999,
+    "minutesWarning": 60,
+    "name": "",
+    "schemaVersion": 6,
+    "subscriberProtected": false,
+    "tag": {
+      "color": {
+        "hexValue": ""
+      },
+      "name": ""
+    },
+    "widgetName": ""
+  },
+  "inactive": {
+    "clkComplicatonFamily": 7,
+    "minutesWarning": 60,
+    "name": "",
+    "schemaVersion": 6,
+    "subscriberProtected": false,
+    "tag": {
+      "color": {
+        "hexValue": ""
+      },
+      "name": ""
+    },
+    "widgetName": ""
+  },
+  "layer": {
+    "alignment": "center",
+    "alpha": 1,
+    "buttonLayerSetting": {
+      "linkType": "weather"
+    },
+    "calendarLayerSetting": {
+      "headerColorHex": "#FFFFFFFF",
+      "horizontalPadding": 0,
+      "showWeekdays": true,
+      "verticalPadding": 0
+    },
+    "chartLayerSetting": {
+      "activityFormat": "steps",
+      "axisColorHex": "#AAAAAAFF",
+      "barStyle": "bar",
+      "content": "weather",
+      "dataEndColorHex": "#FFFFFFFF",
+      "dataStartColorHex": "#AAAAAAFF",
+      "dateFormatType": "DA",
+      "iconOffset": 0,
+      "iconType": "combo",
+      "increment": 7,
+      "incrementType": "daily",
+      "isMulticolorWeatherIcon": false,
+      "showHeadingLabels": true,
+      "showIcons": true,
+      "showLabels": true,
+      "showXAxis": true,
+      "showYAxis": true,
+      "type": "bar",
+      "weatherFormat": "temp",
+      "yAxisPositionTrailing": true
+    },
+    "colorHex": "#FFFFFFFF",
+    "colorHex2": "#FFFFFFFF",
+    "colorHex3": "#FFFFFFFF",
+    "colorType": "white",
+    "colorType2": "white",
+    "countdownLayerSetting": {
+      "eventDate": 0,
+      "formatType": "daysLabel",
+      "gmtOffset": 0,
+      "gmtOffsetEnabled": false,
+      "recurringInterval": "none"
+    },
+    "dataBarLayerSetting": {
+      "autoColor": true,
+      "backgroundColorHex": "#FFFFFF22",
+      "backgroundColorType": "lightClear",
+      "dashPadding": 0,
+      "endColorHex": "#FFFFFFFF",
+      "endColorType": "white",
+      "format": "energyBurned",
+      "isBackgroundCustomColor": true,
+      "isEndCustomColor": true,
+      "isStartCustomColor": true,
+      "startColorHex": "#FFFFFFFF",
+      "startColorType": "white",
+      "style": "flat"
+    },
+    "dataLabelLayerSetting": {
+      "kind": "stepCount"
+    },
+    "dataRingLayerSetting": {
+      "autoColor": true,
+      "backgroundColorHex": "#FFFFFF00",
+      "backgroundColorType": "lightClear",
+      "dashPadding": 0,
+      "endAngle": 360,
+      "endColorHex": "#FFFFFFFF",
+      "endColorType": "white",
+      "format": "energyBurned",
+      "isBackgroundCustomColor": true,
+      "isEndCustomColor": true,
+      "isStartCustomColor": true,
+      "startColorHex": "#FFFFFFFF",
+      "startColorType": "white",
+      "style": "rounded",
+      "thickness": 20
+    },
+    "dateLayerSetting": {
+      "customFormat": "",
+      "formatType": "DD"
+    },
+    "eventLayerSetting": {
+      "calendarDisplayMode": "month",
+      "eventIndex": 1,
+      "horizontalPadding": 0,
+      "labelField": "title",
+      "mode": "label",
+      "reminderCompletionFilter": "uncompleted",
+      "reminderDotColorHex": "#FF9500FF",
+      "showEventDots": true,
+      "showReminderDots": true,
+      "showWeekdays": true,
+      "source": "events",
+      "timeRange": "today",
+      "verticalPadding": 0
+    },
+    "gradientEndPoint": "bottom",
+    "gradientHeight": 3,
+    "gradientPostions": [
+      [
+        0,
+        0
+      ],
+      [
+        0.5,
+        0
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        0.5
+      ],
+      [
+        0.9,
+        0.3
+      ],
+      [
+        1,
+        0.5
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        0.5,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "gradientStartPoint": "top",
+    "gradientType": "linear",
+    "gradientWidth": 3,
+    "groupColorHex": "#FFFFFFFF",
+    "handLayerSetting": {
+      "clockwiseRotation": true,
+      "endAngle": 360,
+      "format": "vector",
+      "kind": "twelveHours",
+      "useTint": false,
+      "vectorStyle": "rounded"
+    },
+    "height": 242,
+    "homeKitLayerSetting": {},
+    "iconLayerSetting": {
+      "category": "commonly_used",
+      "isMoonPhase": false,
+      "isMulticolor": false,
+      "thickness": 3,
+      "type": "heart"
+    },
+    "iconSize": 20,
+    "imageLayerSetting": {
+      "contentMode": "pixel",
+      "preserveTransparency": true,
+      "saturation": 1,
+      "scaleFactor": 3,
+      "useTint": false
+    },
+    "imageStripLayerSetting": {
+      "framesForAnimation": 8,
+      "horizInput": false,
+      "renderType": "framed",
+      "timeWindowType": "dayOfMonth"
+    },
+    "isAutomaticFrame": true,
+    "isCollapsed": false,
+    "isCustomColor": true,
+    "isCustomColor2": true,
+    "isCustomShadowEnabled": true,
+    "isForegroundLayer": false,
+    "isGradient": false,
+    "isHeader": false,
+    "isHidden": false,
+    "isMaskLayer": false,
+    "isShadowEnabled": false,
+    "maskingRect": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "minuteHandLayerSetting": {
+      "animationFormat": "step"
+    },
+    "name": "image",
+    "parallaxAmount": 0,
+    "ringLayerSetting": {
+      "itemScale": 1,
+      "numItems": 12,
+      "paddingScale": 1,
+      "pattern": "allOn",
+      "renderShape": "circle",
+      "rotateItems": false,
+      "shapeType": "thinBox",
+      "text": "",
+      "type": "numbers"
+    },
+    "rotAngle": 0,
+    "secondHandLayerSetting": {
+      "animationFormat": "smooth"
+    },
+    "shadowColorHex": "#AAAAAAFF",
+    "shadowColorType": "black",
+    "shadowRadius": 1,
+    "shadowXPosition": 1,
+    "shadowYPosition": 1,
+    "shapeLayerSetting": {
+      "cornerRadius": 18,
+      "isOutlineCustomColor": true,
+      "outlineColor": "gray",
+      "outlineColorHex": "#808080FF",
+      "outlineWidth": 0,
+      "shapeType": "circle"
+    },
+    "showInTransparentWidgets": false,
+    "textLayerSetting": {
+      "adjustBaselines": false,
+      "animationModifier": 0,
+      "casingType": "unmodified",
+      "detailLevel": "unmodified",
+      "effect": "none",
+      "effectAnimation": "none",
+      "effectModiferSetByTimeofDay": false,
+      "effectModifier": 0,
+      "effectModifier2": 0,
+      "fontFilename": "",
+      "fontName": "",
+      "fontType": "custom",
+      "ptSize": 20,
+      "weightType": "regular"
+    },
+    "timeLayerSetting": {
+      "customFormat": "",
+      "formatType": "AMPM",
+      "gmtOffset": 0,
+      "gmtOffsetEnabled": false,
+      "showTimeZoneStepperView": false
+    },
+    "type": "image",
+    "videoLayerSetting": {
+      "loops": true
+    },
+    "weatherLayerSetting": {
+      "autoColors": true,
+      "dialTextColorHex": "#AAAAAAFF",
+      "formatType": "city",
+      "futurTimeType": "oneHour",
+      "isAmPm": false,
+      "isMulticolorSFSymbol": true,
+      "timeSpanType": "current"
+    },
+    "width": 199,
+    "xPos": 0,
+    "yPos": 0
+  }
+}
